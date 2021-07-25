@@ -1,5 +1,5 @@
 ### Table of Contents  
-- [Purpose](##purpose)  
+- [Purpose](#purpose)  
 - [How to use custom MonoBehaviours](#how-to-use-custom-monobehaviours-that-have-come-with-your-assets-)  
   - [First Steps](#first-steps-)  
   - [Visual Studio](#visual-studio-)  
