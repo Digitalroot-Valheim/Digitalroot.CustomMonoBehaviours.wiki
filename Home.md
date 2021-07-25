@@ -9,16 +9,17 @@ If you have purchased assets from the asset store more-than-likely you have gott
 ## First Steps [&uarr;](#_top "Top")
 
 1. Download your custom asset in Unity for my example I will be using one of my paid assets [Kripto MeshFX](https://assetstore.unity.com/packages/vfx/particles/spells/mesh-effects-67803)
-1. Next head to your Project Settings in Unity we need to make sure we have a few things in the "Player" setup properly 
-1. ![Unity Project Settings](https://github.com/VMP-Valheim/CustomMonoScripts/blob/main/How%20To%20Package%20MonoRepo.dll/UnityProjSettings.png)
+1. Next head to your Project Settings in Unity we need to make sure we have a few things in the "Player" setup properly <br /><br />
+ ![Unity Project Settings](https://raw.githubusercontent.com/Digitalroot-Valheim/Digitalroot.CustomMonoBehaviours/main/docs/UnityProjSettings.png)
 1. The next thing you need to do is setup your prefab to use your custom `MonoBehaviour` component and bundle it.
 1. After you have your object created with this custom `MonoBehaviour` component attached. You need to compile the `MonoBehaviour` into a usable format by your mod / Valheim . You need to click the Assets drop-down tab. Then select
-Open C# project. This will open up a visual studio project related to your Unity project. 
-![Open C#](https://docs.microsoft.com/en-us/visualstudio/gamedev/unity/media/vs/vstu-open-csharp-project.png)
+Open C# project. This will open up a visual studio project related to your Unity project. <br /><br />
+![Open C#](https://raw.githubusercontent.com/Digitalroot-Valheim/Digitalroot.CustomMonoBehaviours/main/docs/context.png)
 
 ## Visual Studio [&uarr;](#_top "Top")
 
-Visual Studio should have opened automatically based on the last step. There COULD be some work to do here depending on how your scripts are written but there is a high chance you won't need to do much. Just press CTRL+B to build the project that has opened when finishing step 4 in the prior sequence. ![Visual Studio project view](VSProjectview.png)
+Visual Studio should have opened automatically based on the last step. There COULD be some work to do here depending on how your scripts are written but there is a high chance you won't need to do much. Just press CTRL+B to build the project that has opened when finishing step 4 in the prior sequence. <br /><br />
+![Visual Studio project view](https://raw.githubusercontent.com/Digitalroot-Valheim/Digitalroot.CustomMonoBehaviours/main/docs/VSProjectview.png)
 
 This will build all the ***.dll** files for your unity project. You will require one of these files in order to use your custom `MonoBehaviour`s with your mod. 
 
@@ -28,17 +29,22 @@ you can locate this file in `UnityProjectFolder\Library\Scriptable Objects\Assem
 
 this shows the **dll** location in my project that is called Valheim
 
-![Locationofdllfile](dlllocation.png)
+![Locationofdllfile](https://raw.githubusercontent.com/Digitalroot-Valheim/Digitalroot.CustomMonoBehaviours/main/docs/dlllocation.png)
 
 
 ## Logic Flow [&uarr;](#_top "Top")
+![Sequence Diagram](http://www.plantuml.com/plantuml/svg/JOpD2i8m48JlUOhr9EmZr4j1Zoq8elVyR36IP4Eo4VhsfXN1op33zp5Z5LsanQ0EygH8KBEs5BHHEr03uZrvMH5FMt_usdI0cpJd6N60CyVi0y6ry8kiW4_2S9ccOztzcTqFRVRCR_egVm0MBb1eeKB94fWLSb_Qr7v1oQcnHulX0m00)
 
-```mermaid
-sequenceDiagram
-Unity ->> Visual Studio: Compile Project into DLL's
-Visual Studio -->> Mod Project: Move into Mod Project for reference by prefabs
-```
-
+<!-- PlantUML
+@startuml
+!theme spacelab
+start
+:**Unity**;
+:**Visual Studio**: Compile Project into DLL's;
+:**Mod Project**: Move into Mod Project for reference by prefabss;
+end
+@enduml
+-->
 
 ## Usage in your mod [&uarr;](#_top "Top")
 
@@ -46,8 +52,9 @@ When you want to deploy this **repository.dll** of custom `MonoBehaviour`s in yo
 
 You will need to do just a few items in the project for your mod. 
 
-First you need to add your **Assembly-CSharp.dll** created earlier to your mod project as a file to be embedded
-![Scripts Location in unity example](embeddedasset.png)
+First you need to add your **Assembly-CSharp.dll** created earlier to your mod project as a file to be embedded.
+<br /><br />
+![Scripts Location in unity example](https://raw.githubusercontent.com/Digitalroot-Valheim/Digitalroot.CustomMonoBehaviours/main/docs/embeddedasset.png)
 
 Once you have done that you will need to use a little code to stream this file on Awake() in order for the prefabs to be able to have their scripts find the supporting functions once they load into ObjectDB/Znet
 
@@ -61,6 +68,6 @@ public void Awake()
 }
 ```
 
-Witness your scripts working in game :D 
+Witness your scripts working in game.
 
-![Proof of working concept](POC.PNG)
+![Proof of working concept](https://raw.githubusercontent.com/Digitalroot-Valheim/Digitalroot.CustomMonoBehaviours/main/docs/POC.PNG)
