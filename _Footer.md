@@ -1,1 +1,1 @@
-By: Digitalroot and sbtoonz | Copyright © Digitalroot Technologies 2021 | Established June 2, 2021
+By: [Digitalroot](https://github.com/digitalroot) and [sbtoonz](https://github.com/sbtoonz) | Copyright © Digitalroot Technologies 2021 | Established June 2, 2021
