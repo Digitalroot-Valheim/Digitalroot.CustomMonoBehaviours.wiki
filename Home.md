@@ -77,7 +77,7 @@ Witness your scripts working in game.
 
 
 ## MonoBehaviourRepositoryLoader [&uarr;](#_top "Top")
-By:[Digitalroot](https://github.com/digitalroot)
+By: [Digitalroot](https://github.com/digitalroot)
 
 #### MonoBehaviourRepository.csproj [&uarr;](#_top "Top")
 
