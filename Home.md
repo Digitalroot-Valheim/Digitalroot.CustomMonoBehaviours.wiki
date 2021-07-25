@@ -63,7 +63,8 @@ Once you have done that you will need to use a little code to stream this file o
 ```c#
 public void Awake()
 {
-  Stream stream = Assembly.GetExecutingAssembly().GetManifestResourceStream("DefaultProjectNamespaceGoesHere.Assembly-CSharp.dll");
+  Stream stream = Assembly.GetExecutingAssembly()
+                          .GetManifestResourceStream("DefaultProjectNamespaceGoesHere.Assembly-CSharp.dll");
   byte[] buffer = new byte[stream.Length];
   stream.Read(buffer, 0, buffer.Length);
   Assembly assembly = Assembly.Load(buffer);
