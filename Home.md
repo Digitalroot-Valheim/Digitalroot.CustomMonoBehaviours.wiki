@@ -76,16 +76,16 @@ Witness your scripts working in game.
 ![Proof of working concept](https://raw.githubusercontent.com/Digitalroot-Valheim/Digitalroot.CustomMonoBehaviours/main/docs/POC.PNG)
 
 
-## MonoBehaviourRepositoryLoader
+## MonoBehaviourRepositoryLoader [&uarr;](#_top "Top")
 By:[Digitalroot](https://github.com/digitalroot)
 
-#### MonoBehaviourRepository.csproj
+#### MonoBehaviourRepository.csproj [&uarr;](#_top "Top")
 
 This is a simple project where each custom `MonoBehaviour` is defined as a class (.cs). 
 These classes are defined in the `global` namepace, which means there is no `namespace` 
 keyword used. I think this is how **Unity** does it.
 
-###### Example
+###### Example [&uarr;](#_top "Top")
 ``` C#
 using UnityEngine;
 
@@ -100,7 +100,7 @@ public class MyCustomMonoBehaviour : MonoBehaviour
 ```
 <br/><br/>
 
-#### Wizard.csproj
+#### Wizard.csproj [&uarr;](#_top "Top")
 
 **Note:** There is a ref to **MonoBehaviourRepository.dll** in the **Wizard.csproj** file. 
 I did this out of convence for testing. It is not required. Wizard.csproj does not have 
@@ -114,11 +114,11 @@ a hard dependency on **MonoBehaviourRepository.dll**
 ```
 <br/><br/>
 
-##### MonoBehaviourRepositoryLoader.cs
+##### MonoBehaviourRepositoryLoader.cs [&uarr;](#_top "Top")
 
 This class adds **Extension** methods to the `GameObject` class and handles loading of **MonoBehaviourRepository.dll** 
 
-###### Code
+###### Code [&uarr;](#_top "Top")
 ``` C#
 using System;
 using System.IO;
@@ -198,10 +198,10 @@ namespace Wizard
 ```
 <br/><br/>
 
-#### Usage
+#### Usage [&uarr;](#_top "Top")
 To add a MonoBehaviour to a `GameObject` use one of the extension methods.
 
-###### Example
+###### Example [&uarr;](#_top "Top")
 ``` C#
         private void LoadAssets()
         {
@@ -215,12 +215,12 @@ To add a MonoBehaviour to a `GameObject` use one of the extension methods.
 ```
 <br/><br/>
 
-#### Magic Strings
+#### Magic Strings [&uarr;](#_top "Top")
 To avoid the usage of [Magic Strings](https://en.wikipedia.org/wiki/Magic_string), 
 a `static` `class` with `public static strings` is used. This is not required, but 
 is strongly encouraged.
 
-###### CustomMonoBehavioursNames
+###### CustomMonoBehavioursNames [&uarr;](#_top "Top")
 ``` C#
     public static class CustomMonoBehavioursNames
     {
@@ -230,7 +230,7 @@ is strongly encouraged.
 ```
 <br/><br/>
 
-#### Proof of concept
+#### Proof of concept [&uarr;](#_top "Top")
 This is a screen shot of the **Wizard** spawned in game with the two custom `MonoBehaviours` attached.
 <br/><br>
 <img src="https://raw.githubusercontent.com/Digitalroot-Valheim/Digitalroot.CustomMonoBehaviours/main/docs/example.png" alt="example" />
