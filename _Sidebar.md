@@ -1,0 +1,12 @@
+### Table of Contents  
+- [Purpose](#purpose-of-having-coding-standards)  
+- [Documentation](#code-should-be-self-documenting-1-)  
+- [Indentation](#indentation-)  
+- [Naming conventions](#naming-conventions-)  
+  - [Pascal case](#pascal-case2-)  
+  - [Camel case](#camel-case2-)  
+- [ORM](#objectrelational-mapping-orm-)  
+- [Unit Tests](#unit-testing-)  
+- [Build Scripts](#build-scripts-)  
+- [Build Pipelines (CI/CD)](#build-pipelines-continuous-integration-ci--continuous-delivery-cd-)  
+- [Infrastructure Automation](#infrastructure-automation-)  
