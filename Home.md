@@ -76,10 +76,10 @@ Witness your scripts working in game.
 ![Proof of working concept](https://raw.githubusercontent.com/Digitalroot-Valheim/Digitalroot.CustomMonoBehaviours/main/docs/POC.PNG)
 
 
-## MonoBehaviourRepositoryLoader [&uarr;](#_top "Top")
+# MonoBehaviourRepositoryLoader [&uarr;](#_top "Top")
 By: [Digitalroot](https://github.com/digitalroot)
 
-#### MonoBehaviourRepository.csproj [&uarr;](#_top "Top")
+### MonoBehaviourRepository.csproj [&uarr;](#_top "Top")
 
 This is a simple project where each custom `MonoBehaviour` is defined as a class (.cs). 
 These classes are defined in the `global` namepace, which means there is no `namespace` 
@@ -100,7 +100,7 @@ public class MyCustomMonoBehaviour : MonoBehaviour
 ```
 <br/><br/>
 
-#### Wizard.csproj [&uarr;](#_top "Top")
+### Wizard.csproj [&uarr;](#_top "Top")
 
 **Note:** There is a ref to **MonoBehaviourRepository.dll** in the **Wizard.csproj** file. 
 I did this out of convence for testing. It is not required. Wizard.csproj does not have 
@@ -114,7 +114,7 @@ a hard dependency on **MonoBehaviourRepository.dll**
 ```
 <br/><br/>
 
-##### MonoBehaviourRepositoryLoader.cs [&uarr;](#_top "Top")
+### MonoBehaviourRepositoryLoader.cs [&uarr;](#_top "Top")
 
 This class adds **Extension** methods to the `GameObject` class and handles loading of **MonoBehaviourRepository.dll** 
 
@@ -198,7 +198,7 @@ namespace Wizard
 ```
 <br/><br/>
 
-#### Usage [&uarr;](#_top "Top")
+### Usage [&uarr;](#_top "Top")
 To add a MonoBehaviour to a `GameObject` use one of the extension methods.
 
 ###### Example [&uarr;](#_top "Top")
@@ -215,7 +215,7 @@ To add a MonoBehaviour to a `GameObject` use one of the extension methods.
 ```
 <br/><br/>
 
-#### Magic Strings [&uarr;](#_top "Top")
+### Magic Strings [&uarr;](#_top "Top")
 To avoid the usage of [Magic Strings](https://en.wikipedia.org/wiki/Magic_string), 
 a `static` `class` with `public static strings` is used. This is not required, but 
 is strongly encouraged.
@@ -230,7 +230,7 @@ is strongly encouraged.
 ```
 <br/><br/>
 
-#### Proof of concept [&uarr;](#_top "Top")
+### Proof of concept [&uarr;](#_top "Top")
 This is a screen shot of the **Wizard** spawned in game with the two custom `MonoBehaviours` attached.
 <br/><br>
 <img src="https://raw.githubusercontent.com/Digitalroot-Valheim/Digitalroot.CustomMonoBehaviours/main/docs/example.png" alt="example" />
