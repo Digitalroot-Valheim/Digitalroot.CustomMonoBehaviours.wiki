@@ -4,6 +4,8 @@ Welcome to the Custom MonoBehaviours wiki!
 # Purpose
 This repository is trying to answer the question. How do I get custom `MonoBehaviour`s out of Unity and into Valheim? 
 
+By: [sbtoonz](https://github.com/sbtoonz)
+
 # How to use custom MonoBehaviours that have come with your assets. [&uarr;](#_top "Top")
 
 If you have purchased assets from the asset store more-than-likely you have gotten a small handful of custom .cs scripts that control certain aspects of your asset. When you try to use those prefabs with Valheim you are usually met with a sea of yellow text explaining how it cannot locate script portions. In the example today we will be working with particle systems respectively therefore the focus of this wiki will be around that style of deployment. 
